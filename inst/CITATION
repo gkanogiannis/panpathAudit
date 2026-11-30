@@ -1,6 +1,18 @@
 citHeader("To cite panpathAudit:")
 
 bibentry(
+    bibtype = "Manual",
+    title = "panpathAudit: Audit Sequence Preservation in GFA Traversals",
+    author = person("Anestis", "Gkanogiannis",
+        email = "anestis@gkanogiannis.com",
+        comment = c(ORCID = "0000-0002-6441-0688")),
+    year = format(Sys.Date(), "%Y"),
+    note = paste("R package version", meta$Version),
+    doi = "10.18129/B9.bioc.panpathAudit",
+    url = "https://bioconductor.org/packages/panpathAudit"
+)
+
+bibentry(
     bibtype = "Article",
     title = paste(
         "Panpath-Audit: Sequence-Level Verification of Embedded",
@@ -13,6 +25,5 @@ bibentry(
     journal = "Preprints",
     volume = "202608.1872",
     note = "Version 1",
-    doi = "10.20944/preprints202608.1872.v1",
-    url = "https://doi.org/10.20944/preprints202608.1872.v1"
+    doi = "10.20944/preprints202608.1872.v1"
 )
