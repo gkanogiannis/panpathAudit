@@ -1,0 +1,20 @@
+url: https://gkanogiannis.github.io/panpathAudit
+template:
+  bootstrap: 5
+
+reference:
+- title: Auditing
+  desc: Compare source FASTA sequences with GFA paths and walks.
+  contents:
+  - auditGFA
+- title: PanPathAuditResult
+  desc: S4 container for audit results and its accessors.
+  contents:
+  - PanPathAuditResult-class
+- title: Package
+  contents:
+  - panpathAudit-package
+
+authors:
+  Anestis Gkanogiannis:
+    href: https://github.com/gkanogiannis

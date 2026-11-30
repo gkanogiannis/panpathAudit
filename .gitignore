@@ -1,6 +1,7 @@
 .DS_Store
 /data
 /data/
+/docs/
 /*.tar.gz
 /*.Rcheck/
 /*.BiocCheck/

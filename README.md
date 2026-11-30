@@ -1,6 +1,7 @@
 # panpathAudit
 
 [![R-CMD-check](https://github.com/gkanogiannis/panpathAudit/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/gkanogiannis/panpathAudit/actions/workflows/R-CMD-check.yaml)
+[![pkgdown](https://github.com/gkanogiannis/panpathAudit/actions/workflows/pkgdown.yml/badge.svg)](https://gkanogiannis.github.io/panpathAudit/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 
 Audit whether FASTA sequences are preserved by named `P` paths and
